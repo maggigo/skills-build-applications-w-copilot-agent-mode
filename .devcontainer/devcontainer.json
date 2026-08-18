@@ -2,9 +2,9 @@
     "name": "OctoFit Tracker Multi-tier Application Codespace",
     "image": "mcr.microsoft.com/devcontainers/base:jammy",
     "features": {
-        "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+        "ghcr.io/devcontainers/features/docker-in-docker:4.0.0": {},
         "ghcr.io/devcontainers/features/github-cli:1": {},
-        "ghcr.io/devcontainers/features/node:1": {
+        "ghcr.io/devcontainers/features/node:2.1.0": {
             "version": "lts",
             "pnpmVersion": "latest",
             "nvmVersion": "latest"
